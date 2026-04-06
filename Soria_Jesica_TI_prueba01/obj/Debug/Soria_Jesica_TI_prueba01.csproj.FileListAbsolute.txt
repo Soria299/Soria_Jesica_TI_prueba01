@@ -1,0 +1,7 @@
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\bin\Debug\Soria_Jesica_TI_prueba01.exe.config
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\bin\Debug\Soria_Jesica_TI_prueba01.exe
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\bin\Debug\Soria_Jesica_TI_prueba01.pdb
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\obj\Debug\Soria_Jesica_TI_prueba01.csproj.AssemblyReference.cache
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\obj\Debug\Soria_Jesica_TI_prueba01.csproj.CoreCompileInputs.cache
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\obj\Debug\Soria_Jesica_TI_prueba01.exe
+C:\Program Files\Visual Studio\Soria_Jesica_TI_prueba01\Soria_Jesica_TI_prueba01\obj\Debug\Soria_Jesica_TI_prueba01.pdb

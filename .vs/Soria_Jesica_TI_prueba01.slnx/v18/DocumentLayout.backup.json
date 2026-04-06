@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|c:\\program files\\visual studio\\soria_jesica_ti_prueba01\\soria_jesica_ti_prueba01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\soria_jesica_ti_prueba01\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\soria_jesica_ti_prueba01\\entities\\dentist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\entities\\dentist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\soria_jesica_ti_prueba01\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\soria_jesica_ti_prueba01\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\soria_jesica_ti_prueba01\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\soria_jesica_ti_prueba01\\exceptions\\businessruleexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD8A8BE-8038-42EB-A288-298A54C8C97F}|Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01.csproj|solutionrelative:soria_jesica_ti_prueba01\\exceptions\\businessruleexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\ValueObjects\\Email.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:52:04.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\Entities\\Patient.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Entities\\Patient.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\Entities\\Patient.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:51:14.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dentist.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Entities\\Dentist.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\Entities\\Dentist.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Entities\\Dentist.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\Entities\\Dentist.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:51:32.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\Entities\\Appointment.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Entities\\Appointment.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\Entities\\Appointment.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:50:51.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Program.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\Program.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Program.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:30:00.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Enums\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\Enums\\AppointmentStatus.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Enums\\AppointmentStatus.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\Enums\\AppointmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:52:21.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BusinessRuleException.cs",
+              "DocumentMoniker": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Exceptions\\BusinessRuleException.cs",
+              "RelativeDocumentMoniker": "Soria_Jesica_TI_prueba01\\Exceptions\\BusinessRuleException.cs",
+              "ToolTip": "C:\\Program Files\\Visual Studio\\Soria_Jesica_TI_prueba01\\Soria_Jesica_TI_prueba01\\Exceptions\\BusinessRuleException.cs",
+              "RelativeToolTip": "Soria_Jesica_TI_prueba01\\Exceptions\\BusinessRuleException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:52:36.296Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
